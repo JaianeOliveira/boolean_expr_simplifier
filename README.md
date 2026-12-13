@@ -58,11 +58,11 @@ O motor procura, de cima para baixo na árvore, a primeira lei que transforma al
 Requer Node 22+.
 
 ```bash
-npm install
-npm run dev        # http://localhost:5173/boolean_expr_simplifier/
-npm test           # testes do motor (Vitest)
-npm run build      # checa tipos e gera o site estático em dist/
-npm run preview    # serve o build localmente
+pnpm install
+pnpm dev           # http://localhost:5173/boolean_expr_simplifier/
+pnpm test          # testes do motor (Vitest)
+pnpm build         # checa tipos e gera o site estático em dist/
+pnpm preview       # serve o build localmente
 ```
 
 ## Estrutura
