@@ -59,7 +59,7 @@ Requer Node 22+.
 
 ```bash
 pnpm install
-pnpm dev           # http://localhost:5173/boolean_expr_simplifier/
+pnpm dev           # http://localhost:5173/
 pnpm test          # testes do motor (Vitest)
 pnpm build         # checa tipos e gera o site estático em dist/
 pnpm preview       # serve o build localmente
@@ -94,4 +94,4 @@ React 19 · TypeScript · Vite · CSS Modules · i18next · Vitest
 
 ## Deploy
 
-Todo push na `main` dispara o workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), que roda os testes, gera o build e publica no GitHub Pages. O caminho base (`/boolean_expr_simplifier/`) está definido em [`vite.config.ts`](vite.config.ts) — se o repositório for renomeado, atualize ali.
+Todo push na `main` dispara o workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), que roda os testes, gera o build e publica no GitHub Pages. O caminho base vem da variável `BASE_PATH` (padrão `/`, lida em [`vite.config.ts`](vite.config.ts)); o workflow do Pages define `BASE_PATH=/boolean_expr_simplifier/` — se o repositório for renomeado, atualize ali.
